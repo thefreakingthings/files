@@ -210,19 +210,37 @@ body.no-gl {
 .notice {
   margin: 0;
   width: 100%;
-  max-width: 46ch;
-  font-size: 10px;
-  line-height: 1.9;
-  text-align: center;
-  color: var(--muted);
+  max-width: 50ch;
+  padding: 14px 16px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  text-align: left;
+  color: var(--ink);
+  background: rgba(217, 131, 127, 0.1);
+  border: 1px solid rgba(217, 131, 127, 0.55);
+  border-left: 4px solid var(--rose);
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(217, 131, 127, 0.14);
   animation: fade 0.8s ease 0.5s both;
 }
 
-.notice b {
-  color: var(--rose);
+.notice::before {
+  content: "!!READ THIS!!";
+  display: block;
+  margin-bottom: 6px;
+  font-size: 11px;
   font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--rose);
 }
 
+.notice b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--rose);
+  color: #180c0d;
+  font-weight: 500;
+}
 .title .line:nth-child(2) {
   animation-delay: 0.07s;
 }
