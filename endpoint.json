@@ -1,8 +1,8 @@
 {
   "UIversion": "0.8",
   "RosemaryVersion": "v1.0.4-espresso-b",
-  "luau": "0.749",
-  "roblox_version": "version-dd5930ab197f4590",
+  "luau": "0.750",
+  "roblox_version": "version-43c2aca1168645f1",
   "emulator_url": "https://github.com/thefreakingthings/files/releases/download/loader/RobloxPlayerBeta.dll",
   "changelogs": [
     "join discord to see changelogs"
